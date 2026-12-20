@@ -1,0 +1,106 @@
+# Verified reference registry for IKB 1.0 (20 Dec 2026).
+# verified_from: the scholarly record actually retrieved. verified_level: "record_or_abstract" means
+# bibliographic details and findings were checked against the publisher, PubMed/PMC, RePEc or a
+# repository record, NOT a full-text reading. Findings marked "secondary" come from a later paper's summary.
+references:
+  - id: DIGIACOMO2018
+    citation: "DiGiacomo, A., Wu, D. W.-L., Lenkic, P., Fraser, B., Zhao, J., & Kingstone, A. (2018). Convenience improves composting and recycling rates in high-density residential buildings. Journal of Environmental Planning and Management, 61(2), 309-331."
+    doi: 10.1080/09640568.2017.1305332
+    verified_from: https://ideas.repec.org/a/taf/jenpmg/v61y2018i2p309-331.html
+    verified_level: record_or_abstract
+  - id: OCONNOR2010
+    citation: "O'Connor, R. T., Lerman, D. C., Fritz, J. N., & Hodde, H. B. (2010). Effects of number and location of bins on plastic recycling at a university. Journal of Applied Behavior Analysis, 43(4), 711-715."
+    doi: 10.1901/jaba.2010.43-711
+    verified_from: PubMed Central record (retrieved during IKB 1.0 construction)
+    verified_level: record_or_abstract
+  - id: VAROTTO2017
+    citation: "Varotto, A., & Spagnolli, A. (2017). Psychological strategies to promote household recycling. A systematic review with meta-analysis of validated field interventions. Journal of Environmental Psychology, 51, 168-188."
+    doi: 10.1016/j.jenvp.2017.03.011
+    verified_from: https://research.unipd.it/handle/11577/3234219
+    verified_level: record_or_abstract
+  - id: WADEHRA2024
+    citation: "Wadehra, S., Nie, Z., & Alpizar, F. (2024). Disentangling the chicken or egg causality dilemma of household waste sorting and segregated waste collection: A randomized controlled trial in India (EfD Discussion Paper 24-8). Environment for Development."
+    doi: null
+    url: https://swopec.hhs.se/gunefd/abs/gunefd2024_008.htm
+    verified_from: https://swopec.hhs.se/gunefd/abs/gunefd2024_008.htm
+    verified_level: record_or_abstract
+    note: Working paper, not peer-reviewed.
+  - id: AUSTIN1993
+    citation: "Austin, J., Hatfield, D. B., Grindle, A. C., & Bailey, J. S. (1993). Increasing recycling in office environments: The effects of specific, informative cues. Journal of Applied Behavior Analysis, 26(2), 247-253."
+    doi: 10.1901/jaba.1993.26-247
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC1297743
+    verified_level: record_or_abstract
+  - id: OSBALDISTON2012
+    citation: "Osbaldiston, R., & Schott, J. P. (2012). Environmental sustainability and behavioral science: Meta-analysis of proenvironmental behavior experiments. Environment and Behavior, 44(2), 257-299."
+    doi: 10.1177/0013916511402673
+    verified_from: "Reference list of Osbaldiston (2013), Sustainability 5(6), 2770, https://mdpi.com/2071-1050/5/6/2770"
+    verified_level: secondary
+    note: Effect sizes quoted (prompts 0.62, making it easy 0.49, rewards 0.46, mean 0.45) are as summarised in Osbaldiston (2013), not read from the 2012 paper.
+  - id: POORTINGA2018
+    citation: "Poortinga, W., & Whitaker, L. (2018). Promoting the use of reusable coffee cups through environmental messaging, the provision of alternatives and financial incentives. Sustainability, 10(3), 873."
+    doi: 10.3390/su10030873
+    verified_from: https://www.mdpi.com/2071-1050/10/3/873
+    verified_level: record_or_abstract
+  - id: BERMAN2015
+    citation: "Berman, E. R., & Johnson, R. K. (2015). The unintended consequences of changes in beverage options and the removal of bottled water on a university campus. American Journal of Public Health, 105(7), 1404-1408."
+    doi: 10.2105/AJPH.2015.302593
+    verified_from: https://econpapers.repec.org/RePEc:aph:ajpbhl:10.2105/ajph.2015.302593_1
+    verified_level: record_or_abstract
+  - id: KARLIN2015
+    citation: "Karlin, B., Zinger, J. F., & Ford, R. (2015). The effects of feedback on energy conservation: A meta-analysis. Psychological Bulletin, 141(6), 1205-1227."
+    doi: 10.1037/a0039650
+    verified_from: https://pureportal.strath.ac.uk/en/publications/the-effects-of-feedback-on-energy-conservation-a-meta-analysis/
+    verified_level: record_or_abstract
+    note: DOI value not shown on the record page; DOI to be confirmed against the publisher before submission.
+  - id: GOLLWITZER2006
+    citation: "Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of effects and processes. Advances in Experimental Social Psychology, 38, 69-119."
+    doi: 10.1016/S0065-2601(06)38002-1
+    verified_from: https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f
+    verified_level: record_or_abstract
+  - id: JACHIMOWICZ2019
+    citation: "Jachimowicz, J. M., Duncan, S., Weber, E. U., & Johnson, E. J. (2019). When and why defaults influence decisions: A meta-analysis of default effects. Behavioural Public Policy, 3(2), 159-186."
+    doi: 10.1017/bpp.2018.43
+    verified_from: https://ideas.repec.org/a/cup/bpubpo/v3y2019i02p159-186_00.html
+    verified_level: record_or_abstract
+    note: Record lists publisher id S2398063X1800043X; DOI to be confirmed against the publisher before submission.
+  - id: SHEERAN2016
+    citation: "Sheeran, P., & Webb, T. L. (2016). The intention-behavior gap. Social and Personality Psychology Compass, 10(9), 503-518."
+    doi: 10.1111/spc3.12265
+    verified_from: https://eprints.whiterose.ac.uk/107519/
+    verified_level: record_or_abstract
+  - id: MICHIE2011
+    citation: "Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel: A new method for characterising and designing behaviour change interventions. Implementation Science, 6, 42."
+    doi: 10.1186/1748-5908-6-42
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582
+    verified_level: full_text_available
+  - id: BYERLY2018
+    citation: "Byerly, H., Balmford, A., Ferraro, P. J., Wagner, C. H., Palchak, E., Polasky, S., Ricketts, T. H., Schwartz, A. J., & Fisher, B. (2018). Nudging pro-environmental behavior: Evidence and opportunities. Frontiers in Ecology and the Environment, 16(3), 159-168."
+    doi: 10.1002/fee.1777
+    verified_from: https://www.repository.cam.ac.uk/bitstream/handle/1810/276879/Byerly_et_al-2018-Frontiers_in_Ecology_and_the_Environment.pdf?sequence=3
+    verified_level: full_text_available
+  - id: NISA2019
+    citation: "Nisa, C. F., Bélanger, J. J., Schumpe, B. M., & Faller, D. G. (2019). Meta-analysis of randomised controlled trials testing behavioural interventions to promote household action on climate change. Nature Communications, 10, 4545."
+    doi: 10.1038/s41467-019-12457-2
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC6778105
+    verified_level: full_text_available
+  - id: SCHULTZ1998
+    citation: "Schultz, P. W. (1999). Changing behavior with normative feedback interventions: A field experiment on curbside recycling. Basic and Applied Social Psychology, 21(1), 25-36."
+    doi: 10.1207/s15324834basp2101_3
+    verified_from: https://informahealthcare.com/doi/abs/10.1207/s15324834basp2101_3
+    verified_level: record_or_abstract
+    note: Record shows title, pages and design; author, volume and issue taken from the DOI record pattern and need confirming.
+  - id: KOLLMUSS2002
+    citation: "Kollmuss, A., & Agyeman, J. (2002). Mind the gap: Why do people act environmentally and what are the barriers to pro-environmental behavior? Environmental Education Research, 8(3), 239-260."
+    doi: 10.1080/13504620220145401
+    verified_from: https://scilit.com/publications/9ffa9493fb9dfb5e70a86ca79b416bc2
+    verified_level: record_or_abstract
+  - id: CRAWFORD1998
+    citation: "Crawford, J. R., Howell, D. C., & Garthwaite, P. H. (1998). Payne and Jones revisited: Estimating the abnormality of test score differences using a modified paired samples t test. Journal of Clinical and Experimental Neuropsychology, 20(6), 898-905."
+    doi: 10.1076/jcen.20.6.898.1112
+    verified_from: https://oro.open.ac.uk/17975
+    verified_level: record_or_abstract
+  - id: SALAHANGE2024
+    citation: "Salahange, L., Sánchez-Martín, J., Dávila-Acedo, M. A., & Cañada-Cañada, F. (2024). A new validated instrument to assess sustainability perception among university students. Discover Sustainability, 5, 400."
+    doi: 10.1007/s43621-024-00623-6
+    verified_from: Supplied by the research team (19 Dec 2026); publisher page still to be checked.
+    verified_level: researcher_supplied

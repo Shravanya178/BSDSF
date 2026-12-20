@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BSDSF: Behavioural Sustainability Decision Support Framework (reference implementation)"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+repository-code: "https://github.com/Shravanya178/BSDSF"
+authors:
+  - family-names: Andhale
+    given-names: Shravanya
+    affiliation: "Vivekanand Education Society's Institute of Technology (VESIT), Mumbai, India"
+  - family-names: Sondur
+    given-names: Shanta
+    affiliation: "Vivekanand Education Society's Institute of Technology (VESIT), Mumbai, India"
+  - family-names: Nehete
+    given-names: Charusheela
+    affiliation: "Vivekanand Education Society's Institute of Technology (VESIT), Mumbai, India"
+keywords:
+  - sustainability behaviour
+  - decision support
+  - COM-B
+  - behaviour change
+  - higher education
+  - explainable rules

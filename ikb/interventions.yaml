@@ -1,0 +1,1136 @@
+schema_version: 3
+ikb_version: '1.0'
+built: '2026-12-20'
+interventions:
+- id: INT-ER-01
+  name: Add or relocate waste segregation and recycling points
+  category: Infrastructure
+  function: Environmental restructuring
+  com_b:
+  - Physical opportunity
+  target_constructs:
+  - B
+  targets_patterns:
+  - ACCESS_CONSTRAINT
+  - WB_CONTRAST
+  - AB_CONTRAST
+  - STRONG_BARRIER
+  targets_barriers:
+  - facilities
+  - effort
+  - routine
+  domains:
+  - waste
+  requires:
+  - field: access
+    domain: matched
+    max: 1
+  deprioritise_if: []
+  level: institutional
+  feasibility:
+    resources:
+    - Bins and signage
+    - Housekeeping or facilities staff
+    - Collection arrangement
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Recycling behaviour items Q28 and Q30 at follow-up
+  - Contamination audits
+  evidence:
+  - ref_id: DIGIACOMO2018
+    citation: DiGiacomo, A., Wu, D. W.-L., Lenkic, P., Fraser, B., Zhao, J., & Kingstone, A. (2018). Convenience improves
+      composting and recycling rates in high-density residential buildings. Journal of Environmental Planning and Management,
+      61(2), 309-331.
+    doi_or_url: 10.1080/09640568.2017.1305332
+    evidence_type: effectiveness
+    design: experimental
+    population: Residents of a multi-family building and university student residences
+    location: Canada
+    setting: Residential, including student housing
+    finding: Moving recycling stations closer to student suites raised container recycling by 147% and paper by 137%; moving
+      compost bins to each floor raised composting by 70%.
+    limitations: Two field experiments; record does not report sample sizes; high-income setting.
+    strength: moderate
+    behaviour_match: same
+    verified_from: https://ideas.repec.org/a/taf/jenpmg/v61y2018i2p309-331.html
+    verified_level: record_or_abstract
+  - ref_id: OCONNOR2010
+    citation: O'Connor, R. T., Lerman, D. C., Fritz, J. N., & Hodde, H. B. (2010). Effects of number and location of bins
+      on plastic recycling at a university. Journal of Applied Behavior Analysis, 43(4), 711-715.
+    doi_or_url: 10.1901/jaba.2010.43-711
+    evidence_type: effectiveness
+    design: quasi_experimental
+    population: University classrooms
+    location: USA
+    setting: Higher education
+    finding: Changing the number and location of bins increased plastic recycling.
+    limitations: Single-site behaviour-analytic design; small number of settings.
+    strength: preliminary
+    behaviour_match: same
+    verified_from: PubMed Central record (retrieved during IKB 1.0 construction)
+    verified_level: record_or_abstract
+  - ref_id: VAROTTO2017
+    citation: Varotto, A., & Spagnolli, A. (2017). Psychological strategies to promote household recycling. A systematic review
+      with meta-analysis of validated field interventions. Journal of Environmental Psychology, 51, 168-188.
+    doi_or_url: 10.1016/j.jenvp.2017.03.011
+    evidence_type: effectiveness
+    design: review
+    population: 36 studies, 70 household recycling interventions
+    location: Multiple
+    setting: Households
+    finding: Environmental alterations and social modelling were the most effective techniques in a random-effects meta-analysis.
+    limitations: Household rather than campus settings.
+    strength: strong
+    behaviour_match: same
+    verified_from: https://research.unipd.it/handle/11577/3234219
+    verified_level: record_or_abstract
+  - ref_id: WADEHRA2024
+    citation: 'Wadehra, S., Nie, Z., & Alpizar, F. (2024). Disentangling the chicken or egg causality dilemma of household
+      waste sorting and segregated waste collection: A randomized controlled trial in India (EfD Discussion Paper 24-8). Environment
+      for Development.'
+    doi_or_url: https://swopec.hhs.se/gunefd/abs/gunefd2024_008.htm
+    evidence_type: effectiveness
+    design: experimental
+    population: Households in a large-scale RCT
+    location: India
+    setting: Households, municipal collection
+    finding: Encouraging source segregation, when segregated collection was guaranteed, raised segregated disposal by more
+      than 200% for at least six months; collection alone had a small effect.
+    limitations: Working paper, not peer-reviewed; household setting.
+    strength: moderate
+    behaviour_match: same
+    verified_from: https://swopec.hhs.se/gunefd/abs/gunefd2024_008.htm
+    verified_level: record_or_abstract
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: 'Place segregated recycling bins (dry, wet, plastic, paper) close to where waste is generated: classrooms,
+    hostel floors, canteens.'
+  target_behaviour: Waste segregation and recycling (Q28, Q30)
+  theoretical_foundation: COM-B physical opportunity; BCW environmental restructuring (Michie et al., 2011)
+  evidence_class: strong
+  evidence_class_rationale: A meta-analysis plus randomised field experiments on the same behaviour, one in student residences;
+    Indian evidence is from households and stresses that a segregated collection system must exist downstream.
+  context_match:
+    behaviour: same
+    higher_education: yes (DiGiacomo 2018; O'Connor 2010)
+    india: partial (households, Wadehra 2024)
+  risks:
+  - Bins without a segregated collection chain lead to re-mixing and loss of trust (Wadehra et al., 2024)
+  - Contamination if bins are not clearly labelled
+  effect_summary: Large relative increases in field experiments
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-ER-02
+  name: Water refill stations and reusable bottle provision
+  category: Infrastructure
+  function: Environmental restructuring
+  com_b:
+  - Physical opportunity
+  target_constructs:
+  - B
+  targets_patterns:
+  - ACCESS_CONSTRAINT
+  targets_barriers:
+  - facilities
+  - cost
+  domains:
+  - water
+  requires:
+  - field: access
+    domain: matched
+    max: 1
+  deprioritise_if: []
+  level: institutional
+  feasibility:
+    resources:
+    - Refill points
+    - Maintenance and water-quality checks
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Refill point usage counts
+  evidence:
+  - ref_id: BERMAN2015
+    citation: Berman, E. R., & Johnson, R. K. (2015). The unintended consequences of changes in beverage options and the removal
+      of bottled water on a university campus. American Journal of Public Health, 105(7), 1404-1408.
+    doi_or_url: 10.2105/AJPH.2015.302593
+    evidence_type: risk
+    design: observational
+    population: Campus consumers, University of Vermont
+    location: USA
+    setting: Higher education
+    finding: Removing bottled water sales (a restriction) increased bottle shipments, calories and added sugar; the number
+      of bottles entering the waste stream did not fall.
+    limitations: Shipment data as a proxy; one campus; it evaluates a ban, not refill provision.
+    strength: preliminary
+    behaviour_match: related
+    verified_from: https://econpapers.repec.org/RePEc:aph:ajpbhl:10.2105/ajph.2015.302593_1
+    verified_level: record_or_abstract
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: Install or repair drinking-water refill points and make reusable bottles easy to obtain.
+  target_behaviour: Reduced single-use bottle purchase (not measured by the default instrument)
+  theoretical_foundation: COM-B physical opportunity; BCW environmental restructuring
+  evidence_class: theoretical
+  evidence_class_rationale: No verified study of refill-point effectiveness was found in this review; the one campus study
+    shows that restriction without convenient alternatives can backfire.
+  context_match:
+    behaviour: opportunity only (water behaviour not measured)
+    higher_education: risk evidence only
+    india: none found
+  risks:
+  - Restricting bottled water without convenient refill access can shift students to sugary drinks (Berman & Johnson, 2015)
+  - Water quality and maintenance must be assured
+  effect_summary: Unknown
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-EN-01
+  name: Campus reuse, repair or swap facility
+  category: Infrastructure or service
+  function: Enablement
+  com_b:
+  - Physical opportunity
+  target_constructs:
+  - B
+  targets_patterns:
+  - ACCESS_CONSTRAINT
+  - WB_CONTRAST
+  targets_barriers:
+  - facilities
+  - cost
+  domains:
+  - reuse
+  - products
+  requires:
+  - field: access
+    domain: matched
+    max: 1
+  deprioritise_if: []
+  level: institutional
+  feasibility:
+    resources:
+    - Space
+    - Volunteer coordination
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Items exchanged
+  - Participation
+  evidence:
+  - ref_id: POORTINGA2018
+    citation: Poortinga, W., & Whitaker, L. (2018). Promoting the use of reusable coffee cups through environmental messaging,
+      the provision of alternatives and financial incentives. Sustainability, 10(3), 873.
+    doi_or_url: 10.3390/su10030873
+    evidence_type: effectiveness
+    design: quasi_experimental
+    population: Customers of 12 workplace cafes, 8 at universities
+    location: UK
+    setting: Higher education and workplaces
+    finding: Distributing free reusable cups raised the share of drinks in reusable cups by about 4.3 percentage points; selling
+      them by about 2.5 points.
+    limitations: Interrupted time series over five weeks; effects modest and faded slightly; cups only.
+    strength: moderate
+    behaviour_match: related
+    verified_from: https://www.mdpi.com/2071-1050/10/3/873
+    verified_level: record_or_abstract
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: 'Provide reusable alternatives on campus: free or low-cost reusable cups or containers, and a reuse, repair
+    or swap point.'
+  target_behaviour: Reuse of items and containers (reuse is opportunity-only in the default instrument; products link to Q29, Q33)
+  theoretical_foundation: COM-B physical opportunity; BCW enablement
+  evidence_class: moderate
+  evidence_class_rationale: One controlled multi-site field study, mostly on university campuses, for provision of reusable
+    cups; no verified evidence was found for repair or swap facilities.
+  context_match:
+    behaviour: related (cups, not repair)
+    higher_education: 'yes'
+    india: none found
+  risks:
+  - Free items may be taken but not used
+  - Repair and swap points need staffing
+  effect_summary: Small absolute increases
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-PR-01
+  name: Point-of-decision prompts at existing bins and refill points
+  category: Prompts
+  function: Environmental restructuring (prompts and cues)
+  com_b:
+  - Automatic motivation
+  - Physical opportunity
+  target_constructs:
+  - B
+  targets_patterns:
+  - WB_CONTRAST
+  - AB_CONTRAST
+  - STRONG_BARRIER
+  targets_barriers:
+  - routine
+  - time
+  - information
+  domains:
+  - waste
+  - water
+  requires:
+  - field: access
+    domain: matched
+    min: 2
+  deprioritise_if: []
+  level: institutional
+  feasibility:
+    resources:
+    - Signage design
+    - Placement plan
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Behaviour items in the matched domain
+  evidence:
+  - ref_id: AUSTIN1993
+    citation: 'Austin, J., Hatfield, D. B., Grindle, A. C., & Bailey, J. S. (1993). Increasing recycling in office environments:
+      The effects of specific, informative cues. Journal of Applied Behavior Analysis, 26(2), 247-253.'
+    doi_or_url: 10.1901/jaba.1993.26-247
+    evidence_type: effectiveness
+    design: quasi_experimental
+    population: About 217 staff and students in two university departments
+    location: USA
+    setting: Higher education
+    finding: Specific signs placed next to bins improved recycling by 29 to 54% over baseline; signs 4 m away worked less
+      well (17%).
+    limitations: Multiple-baseline design in two departments; 1990s office setting.
+    strength: preliminary
+    behaviour_match: same
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC1297743
+    verified_level: record_or_abstract
+  - ref_id: OSBALDISTON2012
+    citation: 'Osbaldiston, R., & Schott, J. P. (2012). Environmental sustainability and behavioral science: Meta-analysis
+      of proenvironmental behavior experiments. Environment and Behavior, 44(2), 257-299.'
+    doi_or_url: 10.1177/0013916511402673
+    evidence_type: effectiveness
+    design: review
+    population: Pro-environmental behaviour experiments
+    location: Multiple
+    setting: Mixed
+    finding: Prompts were among the more effective treatment types (summarised effect 0.62 against a mean of 0.45).
+    limitations: Effect sizes taken from a secondary summary (Osbaldiston, 2013).
+    strength: moderate
+    behaviour_match: related
+    verified_from: Reference list of Osbaldiston (2013), Sustainability 5(6), 2770, https://mdpi.com/2071-1050/5/6/2770
+    verified_level: secondary
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: Short, specific signs at existing bins and refill points saying what goes where.
+  target_behaviour: Correct disposal at the point of decision (Q28, Q30)
+  theoretical_foundation: COM-B automatic motivation; BCW environmental restructuring (prompts)
+  evidence_class: moderate
+  evidence_class_rationale: Supportive meta-analytic summary and a campus field study on the same behaviour; prompts only
+    work where facilities exist, which the engine's requirement (access 2 or more) enforces.
+  context_match:
+    behaviour: same
+    higher_education: 'yes'
+    india: none found
+  risks:
+  - Sign fatigue; effects can fade without maintenance
+  effect_summary: Small to moderate
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-ED-01
+  name: Short practical sustainability learning module
+  category: Learning
+  function: Education
+  com_b:
+  - Psychological capability
+  target_constructs:
+  - K
+  targets_patterns:
+  - K_BELOW_OTHERS
+  - LOW_ORGANISED_EXPOSURE
+  targets_barriers:
+  - information
+  domains:
+  - any
+  requires: []
+  deprioritise_if:
+  - ACCESS_CONSTRAINT
+  level: cohort
+  feasibility:
+    resources:
+    - Session time
+    - Facilitator
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Knowledge items Q9 and Q10
+  - Coded open response Q8
+  evidence:
+  - ref_id: NISA2019
+    citation: Nisa, C. F., Bélanger, J. J., Schumpe, B. M., & Faller, D. G. (2019). Meta-analysis of randomised controlled
+      trials testing behavioural interventions to promote household action on climate change. Nature Communications, 10, 4545.
+    doi_or_url: 10.1038/s41467-019-12457-2
+    evidence_type: effectiveness
+    design: review
+    population: 83 RCTs, about 3.09 million observations
+    location: Multiple
+    setting: Households
+    finding: Information interventions had a very small effect (d = -0.048 in the authors' sign convention, probability of
+      benefit 3.4%).
+    limitations: Household climate actions, not campus waste.
+    strength: strong
+    behaviour_match: related
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC6778105
+    verified_level: full_text_available
+  - ref_id: BYERLY2018
+    citation: 'Byerly, H., Balmford, A., Ferraro, P. J., Wagner, C. H., Palchak, E., Polasky, S., Ricketts, T. H., Schwartz,
+      A. J., & Fisher, B. (2018). Nudging pro-environmental behavior: Evidence and opportunities. Frontiers in Ecology and
+      the Environment, 16(3), 159-168.'
+    doi_or_url: 10.1002/fee.1777
+    evidence_type: effectiveness
+    design: review
+    population: 72 studies, 160 interventions
+    location: Multiple
+    setting: Mixed
+    finding: Contextual changes and financial incentives generally outperformed education.
+    limitations: Narrative synthesis across six domains.
+    strength: moderate
+    behaviour_match: related
+    verified_from: https://www.repository.cam.ac.uk/bitstream/handle/1810/276879/Byerly_et_al-2018-Frontiers_in_Ecology_and_the_Environment.pdf?sequence=3
+    verified_level: full_text_available
+  - ref_id: KOLLMUSS2002
+    citation: 'Kollmuss, A., & Agyeman, J. (2002). Mind the gap: Why do people act environmentally and what are the barriers
+      to pro-environmental behavior? Environmental Education Research, 8(3), 239-260.'
+    doi_or_url: 10.1080/13504620220145401
+    evidence_type: theoretical
+    design: review
+    population: Theoretical review
+    location: n/a
+    setting: n/a
+    finding: Knowledge and awareness alone do not reliably translate into pro-environmental behaviour.
+    limitations: Theory, not effect estimates.
+    strength: theoretical
+    behaviour_match: related
+    verified_from: https://scilit.com/publications/9ffa9493fb9dfb5e70a86ca79b416bc2
+    verified_level: record_or_abstract
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: A short practical learning module on what sustainable action involves on this campus.
+  target_behaviour: Self-perceived knowledge (Q9, Q10); indirectly all behaviour
+  theoretical_foundation: COM-B psychological capability; BCW education; knowledge-behaviour gap (Kollmuss & Agyeman, 2002)
+  evidence_class: moderate
+  evidence_class_rationale: Strong meta-analytic evidence exists, but it shows information alone has very small effects; this
+    supports keeping education as a complement, which the v0.2 rule already does by deprioritising it under access constraints.
+  context_match:
+    behaviour: related
+    higher_education: no direct study verified
+    india: none found
+  risks:
+  - Raising awareness without removing constraints can increase frustration
+  effect_summary: Very small on behaviour
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-TR-01
+  name: Hands-on skills workshop (segregation, repair, low-cost alternatives)
+  category: Learning
+  function: Training
+  com_b:
+  - Physical capability
+  - Psychological capability
+  target_constructs:
+  - SE
+  - B
+  targets_patterns:
+  - WB_CONTRAST
+  - SEB_CONTRAST
+  - K_BELOW_OTHERS
+  targets_barriers:
+  - information
+  - effort
+  domains:
+  - any
+  requires: []
+  deprioritise_if: []
+  level: cohort
+  feasibility:
+    resources:
+    - Workshop space
+    - Materials
+    - Trainer
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Self-efficacy items
+  - Behaviour items
+  evidence:
+  - ref_id: MICHIE2011
+    citation: 'Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel: A new method for characterising
+      and designing behaviour change interventions. Implementation Science, 6, 42.'
+    doi_or_url: 10.1186/1748-5908-6-42
+    evidence_type: theoretical
+    design: review
+    population: Framework
+    location: n/a
+    setting: n/a
+    finding: Training is the intervention function that targets capability.
+    limitations: Framework, not effectiveness evidence.
+    strength: theoretical
+    behaviour_match: n/a
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582
+    verified_level: full_text_available
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: 'Hands-on skills session: how to segregate, repair and find low-cost alternatives.'
+  target_behaviour: Self-efficacy (Q34-Q40) and behaviour
+  theoretical_foundation: COM-B physical and psychological capability; BCW training (Michie et al., 2011)
+  evidence_class: theoretical
+  evidence_class_rationale: No verified effectiveness study of skills training for campus waste or repair behaviour was found
+    in this review.
+  context_match:
+    behaviour: n/a
+    higher_education: none found
+    india: none found
+  risks:
+  - Low attendance by those with low self-efficacy
+  effect_summary: Unknown
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-MO-01
+  name: Peer-led sustainability activities and student challenges
+  category: Social
+  function: Modelling
+  com_b:
+  - Social opportunity
+  - Reflective motivation
+  target_constructs:
+  - W
+  - SE
+  targets_patterns:
+  - LOW_ORGANISED_EXPOSURE
+  - SEB_CONTRAST
+  - WB_CONTRAST
+  targets_barriers:
+  - support
+  domains:
+  - any
+  requires: []
+  deprioritise_if: []
+  level: cohort
+  feasibility:
+    resources:
+    - Student club
+    - Coordination time
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Participation
+  - Willingness and behaviour items
+  evidence:
+  - ref_id: VAROTTO2017
+    citation: Varotto, A., & Spagnolli, A. (2017). Psychological strategies to promote household recycling. A systematic review
+      with meta-analysis of validated field interventions. Journal of Environmental Psychology, 51, 168-188.
+    doi_or_url: 10.1016/j.jenvp.2017.03.011
+    evidence_type: effectiveness
+    design: review
+    population: 36 studies, 70 household recycling interventions
+    location: Multiple
+    setting: Households
+    finding: Social modelling was one of the two most effective techniques for household recycling.
+    limitations: Household setting.
+    strength: strong
+    behaviour_match: same
+    verified_from: https://research.unipd.it/handle/11577/3234219
+    verified_level: record_or_abstract
+  - ref_id: SCHULTZ1998
+    citation: 'Schultz, P. W. (1999). Changing behavior with normative feedback interventions: A field experiment on curbside
+      recycling. Basic and Applied Social Psychology, 21(1), 25-36.'
+    doi_or_url: 10.1207/s15324834basp2101_3
+    evidence_type: effectiveness
+    design: experimental
+    population: 605 single-family households
+    location: USA
+    setting: Households
+    finding: Individual and neighbourhood (descriptive norm) feedback increased participation and amount recycled over 17
+      weeks; contamination did not change.
+    limitations: Older study; households; door-hanger delivery.
+    strength: moderate
+    behaviour_match: same
+    verified_from: https://informahealthcare.com/doi/abs/10.1207/s15324834basp2101_3
+    verified_level: record_or_abstract
+  - ref_id: NISA2019
+    citation: Nisa, C. F., Bélanger, J. J., Schumpe, B. M., & Faller, D. G. (2019). Meta-analysis of randomised controlled
+      trials testing behavioural interventions to promote household action on climate change. Nature Communications, 10, 4545.
+    doi_or_url: 10.1038/s41467-019-12457-2
+    evidence_type: effectiveness
+    design: review
+    population: 83 RCTs
+    location: Multiple
+    setting: Households
+    finding: Social comparison had a very small average effect (d = -0.077 in the authors' sign convention).
+    limitations: Climate actions broadly, not recycling only.
+    strength: strong
+    behaviour_match: related
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC6778105
+    verified_level: full_text_available
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: Student-led activities and challenges in which peers demonstrate and share sustainable actions.
+  target_behaviour: Willingness and behaviour; participation
+  theoretical_foundation: COM-B social opportunity and reflective motivation; BCW modelling; social norms
+  evidence_class: moderate
+  evidence_class_rationale: Consistent support for social modelling in recycling, but the broader RCT meta-analysis shows
+    small average effects; no campus study verified.
+  context_match:
+    behaviour: same
+    higher_education: no direct study verified
+    india: none found
+  risks:
+  - Reaches already-engaged students more than others
+  - Norm messages can backfire if they reveal that few peers act
+  effect_summary: Small
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-PE-01
+  name: Messaging that links sustainability to students' own goals and norms
+  category: Communication
+  function: Persuasion
+  com_b:
+  - Reflective motivation
+  target_constructs:
+  - W
+  - A
+  targets_patterns:
+  - KW_CONTRAST
+  targets_barriers: []
+  domains:
+  - any
+  requires: []
+  deprioritise_if:
+  - ACCESS_CONSTRAINT
+  level: cohort
+  feasibility:
+    resources:
+    - Communication channels
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Willingness items
+  evidence:
+  - ref_id: NISA2019
+    citation: Nisa, C. F., Bélanger, J. J., Schumpe, B. M., & Faller, D. G. (2019). Meta-analysis of randomised controlled
+      trials testing behavioural interventions to promote household action on climate change. Nature Communications, 10, 4545.
+    doi_or_url: 10.1038/s41467-019-12457-2
+    evidence_type: effectiveness
+    design: review
+    population: 83 RCTs
+    location: Multiple
+    setting: Households
+    finding: Appeals showed a small average effect (d = -0.266 in the authors' sign convention, probability of benefit 18.8%);
+      no evidence of durable effects after interventions ended.
+    limitations: Household climate actions.
+    strength: strong
+    behaviour_match: related
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC6778105
+    verified_level: full_text_available
+  - ref_id: POORTINGA2018
+    citation: Poortinga, W., & Whitaker, L. (2018). Promoting the use of reusable coffee cups through environmental messaging,
+      the provision of alternatives and financial incentives. Sustainability, 10(3), 873.
+    doi_or_url: 10.3390/su10030873
+    evidence_type: effectiveness
+    design: quasi_experimental
+    population: 12 workplace cafes, 8 at universities
+    location: UK
+    setting: Higher education and workplaces
+    finding: Environmental messaging alone raised reusable cup use by about 2.3 percentage points.
+    limitations: Modest effect; cups only.
+    strength: moderate
+    behaviour_match: related
+    verified_from: https://www.mdpi.com/2071-1050/10/3/873
+    verified_level: record_or_abstract
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: Messages linking sustainable action to students' own goals, identity and peer norms.
+  target_behaviour: Willingness (Q24-Q27)
+  theoretical_foundation: COM-B reflective motivation; BCW persuasion
+  evidence_class: moderate
+  evidence_class_rationale: Randomised and controlled evidence shows small, short-lived effects of persuasion.
+  context_match:
+    behaviour: related
+    higher_education: yes (Poortinga & Whitaker, 2018)
+    india: none found
+  risks:
+  - Short-lived effects
+  effect_summary: Small
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-IN-01
+  name: Subsidy, discount or deposit-return for sustainable alternatives
+  category: Economic
+  function: Incentivisation
+  com_b:
+  - Reflective motivation
+  - Physical opportunity
+  target_constructs:
+  - B
+  targets_patterns:
+  - STRONG_BARRIER
+  - WB_CONTRAST
+  targets_barriers:
+  - cost
+  domains:
+  - products
+  - reuse
+  requires: []
+  deprioritise_if: []
+  level: institutional
+  feasibility:
+    resources:
+    - Budget
+    - Vendor agreements
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Uptake
+  - Behaviour item Q33
+  evidence:
+  - ref_id: POORTINGA2018
+    citation: Poortinga, W., & Whitaker, L. (2018). Promoting the use of reusable coffee cups through environmental messaging,
+      the provision of alternatives and financial incentives. Sustainability, 10(3), 873.
+    doi_or_url: 10.3390/su10030873
+    evidence_type: effectiveness
+    design: quasi_experimental
+    population: 12 workplace cafes, 8 at universities
+    location: UK
+    setting: Higher education and workplaces
+    finding: A charge on disposable cups raised reusable cup use by about 3.4 points; a discount for reusables had no significant
+      effect.
+    limitations: Single product; five-week windows.
+    strength: moderate
+    behaviour_match: related
+    verified_from: https://www.mdpi.com/2071-1050/10/3/873
+    verified_level: record_or_abstract
+  - ref_id: BYERLY2018
+    citation: 'Byerly, H., Balmford, A., Ferraro, P. J., Wagner, C. H., Palchak, E., Polasky, S., Ricketts, T. H., Schwartz,
+      A. J., & Fisher, B. (2018). Nudging pro-environmental behavior: Evidence and opportunities. Frontiers in Ecology and
+      the Environment, 16(3), 159-168.'
+    doi_or_url: 10.1002/fee.1777
+    evidence_type: effectiveness
+    design: review
+    population: 72 studies
+    location: Multiple
+    setting: Mixed
+    finding: Financial incentives generally outperformed education.
+    limitations: Narrative synthesis.
+    strength: moderate
+    behaviour_match: related
+    verified_from: https://www.repository.cam.ac.uk/bitstream/handle/1810/276879/Byerly_et_al-2018-Frontiers_in_Ecology_and_the_Environment.pdf?sequence=3
+    verified_level: full_text_available
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: 'Price signals for sustainable alternatives: a charge on disposables, a deposit-return, or a subsidy.'
+  target_behaviour: Sustainable purchasing (Q29, Q33) and reuse
+  theoretical_foundation: COM-B reflective motivation; BCW incentivisation
+  evidence_class: moderate
+  evidence_class_rationale: Controlled campus evidence that charges work better than discounts; cost was a common strong
+    barrier in the development study.
+  context_match:
+    behaviour: related
+    higher_education: 'yes'
+    india: none found
+  risks:
+  - Charges may burden students with low budgets; pair with free alternatives
+  effect_summary: Small; charges more effective than discounts
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-FB-01
+  name: Self-monitoring with periodic feedback
+  category: Feedback
+  function: Enablement (self-monitoring and feedback)
+  com_b:
+  - Reflective motivation
+  - Automatic motivation
+  target_constructs:
+  - B
+  targets_patterns:
+  - WB_CONTRAST
+  - AB_CONTRAST
+  targets_barriers:
+  - routine
+  - time
+  domains:
+  - any
+  requires:
+  - field: control
+    domain: matched
+    min: 2
+  deprioritise_if:
+  - ACCESS_CONSTRAINT
+  level: individual
+  feasibility:
+    resources:
+    - Simple tracker or app
+    - Feedback schedule
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Behaviour items
+  - Engagement
+  evidence:
+  - ref_id: SCHULTZ1998
+    citation: 'Schultz, P. W. (1999). Changing behavior with normative feedback interventions: A field experiment on curbside
+      recycling. Basic and Applied Social Psychology, 21(1), 25-36.'
+    doi_or_url: 10.1207/s15324834basp2101_3
+    evidence_type: effectiveness
+    design: experimental
+    population: 605 households
+    location: USA
+    setting: Households
+    finding: Individual household feedback increased recycling participation and amount.
+    limitations: Households; older study.
+    strength: moderate
+    behaviour_match: same
+    verified_from: https://informahealthcare.com/doi/abs/10.1207/s15324834basp2101_3
+    verified_level: record_or_abstract
+  - ref_id: KARLIN2015
+    citation: 'Karlin, B., Zinger, J. F., & Ford, R. (2015). The effects of feedback on energy conservation: A meta-analysis.
+      Psychological Bulletin, 141(6), 1205-1227.'
+    doi_or_url: 10.1037/a0039650
+    evidence_type: effectiveness
+    design: review
+    population: 42 feedback studies, 1976-2010
+    location: Multiple
+    setting: Households
+    finding: Feedback reduced energy use with a small average effect (r = .071) and wide variation.
+    limitations: Energy, not waste.
+    strength: strong
+    behaviour_match: indirect
+    verified_from: https://pureportal.strath.ac.uk/en/publications/the-effects-of-feedback-on-energy-conservation-a-meta-analysis/
+    verified_level: record_or_abstract
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: Students record their own actions and receive periodic feedback, optionally compared with peers.
+  target_behaviour: Behaviour where the student has control
+  theoretical_foundation: COM-B reflective and automatic motivation; self-monitoring
+  evidence_class: moderate
+  evidence_class_rationale: One randomised field experiment on recycling plus a meta-analysis for a related behaviour.
+  context_match:
+    behaviour: same (Schultz) and indirect (Karlin)
+    higher_education: none found
+    india: none found
+  risks:
+  - Self-reported logs are open to bias
+  - Engagement drops over time
+  effect_summary: Small
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-ST-01
+  name: Escalate to shared or institutional decision-makers (hostel, landlord, campus estates)
+  category: Governance
+  function: Environmental restructuring (structural)
+  com_b:
+  - Physical opportunity
+  target_constructs:
+  - B
+  targets_patterns:
+  - CONTROL_CONSTRAINT
+  targets_barriers:
+  - control
+  domains:
+  - any
+  requires: []
+  deprioritise_if: []
+  level: institutional
+  feasibility:
+    resources:
+    - Stakeholder contact
+    cost_estimate: null
+    infrastructure: null
+    stakeholders: []
+  evaluation_measures:
+  - Control items at follow-up
+  evidence:
+  - ref_id: WADEHRA2024
+    citation: 'Wadehra, S., Nie, Z., & Alpizar, F. (2024). Disentangling the chicken or egg causality dilemma of household
+      waste sorting and segregated waste collection: A randomized controlled trial in India (EfD Discussion Paper 24-8). Environment
+      for Development.'
+    doi_or_url: https://swopec.hhs.se/gunefd/abs/gunefd2024_008.htm
+    evidence_type: indirect
+    design: experimental
+    population: Households in a large-scale RCT
+    location: India
+    setting: Municipal collection
+    finding: Household effort produced gains only when a segregated collection service was guaranteed, showing that system-level
+      provision is a precondition.
+    limitations: Working paper; addresses collection services, not escalation itself.
+    strength: preliminary
+    behaviour_match: indirect
+    verified_from: https://swopec.hhs.se/gunefd/abs/gunefd2024_008.htm
+    verified_level: record_or_abstract
+  - ref_id: MICHIE2011
+    citation: 'Michie, S., van Stralen, M. M., & West, R. (2011). The behaviour change wheel: A new method for characterising
+      and designing behaviour change interventions. Implementation Science, 6, 42.'
+    doi_or_url: 10.1186/1748-5908-6-42
+    evidence_type: theoretical
+    design: review
+    population: Framework
+    location: n/a
+    setting: n/a
+    finding: Opportunity is a separate COM-B component; when it is lacking, interventions on motivation or capability are
+      unlikely to work.
+    limitations: Framework.
+    strength: theoretical
+    behaviour_match: n/a
+    verified_from: https://pmc.ncbi.nlm.nih.gov/articles/PMC3096582
+    verified_level: full_text_available
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+  description: Raise the issue with whoever controls the decision (hostel warden, landlord, canteen, estates) so the change
+    is made at system level.
+  target_behaviour: Control over shared decisions (Q42)
+  theoretical_foundation: COM-B physical opportunity; BCW environmental restructuring at system level
+  evidence_class: theoretical
+  evidence_class_rationale: Supported by theory and by indirect Indian evidence that system provision is a precondition; escalation
+    as an intervention has not been evaluated.
+  context_match:
+    behaviour: n/a
+    higher_education: none found
+    india: indirect (Wadehra et al., 2024)
+  risks:
+  - Depends on the decision-maker's willingness and resources
+  effect_summary: Unknown
+  added_in: '0.2'
+  addition_justification: null
+- id: INT-PL-01
+  name: If-then action planning (implementation intentions) for one chosen action
+  category: Planning
+  function: Enablement
+  com_b:
+  - Reflective motivation
+  - Automatic motivation
+  target_constructs:
+  - B
+  - W
+  targets_patterns:
+  - WB_CONTRAST
+  - AB_CONTRAST
+  - STRONG_BARRIER
+  targets_barriers:
+  - routine
+  - time
+  domains:
+  - any
+  requires: []
+  deprioritise_if:
+  - ACCESS_CONSTRAINT
+  level: individual
+  feasibility:
+    resources:
+    - Short guided form or app prompt
+    - 10 minutes of student time
+    cost_estimate: low
+    infrastructure: null
+    stakeholders:
+    - Student
+  evaluation_measures:
+  - Behaviour items in the matched domain at follow-up
+  - Whether the planned action was carried out
+  description: 'Each student writes a specific plan: ''When situation X happens, I will do Y'' for one sustainable action
+    they already intend.'
+  target_behaviour: Turning stated willingness into action
+  theoretical_foundation: Intention-behaviour gap (Sheeran & Webb, 2016); implementation intentions (Gollwitzer & Sheeran,
+    2006)
+  evidence:
+  - ref_id: GOLLWITZER2006
+    citation: 'Gollwitzer, P. M., & Sheeran, P. (2006). Implementation intentions and goal achievement: A meta-analysis of
+      effects and processes. Advances in Experimental Social Psychology, 38, 69-119.'
+    doi_or_url: 10.1016/S0065-2601(06)38002-1
+    evidence_type: effectiveness
+    design: review
+    population: 94 independent tests across goal domains
+    location: Multiple
+    setting: Mixed
+    finding: Implementation intentions had a medium-to-large effect on goal attainment (d = 0.65).
+    limitations: Few environmental studies; effects in this domain not separately reported in the record.
+    strength: strong
+    behaviour_match: indirect
+    verified_from: https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f
+    verified_level: record_or_abstract
+  - ref_id: SHEERAN2016
+    citation: Sheeran, P., & Webb, T. L. (2016). The intention-behavior gap. Social and Personality Psychology Compass, 10(9),
+      503-518.
+    doi_or_url: 10.1111/spc3.12265
+    evidence_type: theoretical
+    design: review
+    population: Review
+    location: n/a
+    setting: n/a
+    finding: People often fail to act on their intentions; planning is one of the strategies proposed to close the gap.
+    limitations: Review; record gives no size of the gap.
+    strength: theoretical
+    behaviour_match: related
+    verified_from: https://eprints.whiterose.ac.uk/107519/
+    verified_level: record_or_abstract
+  evidence_class: indirect
+  evidence_class_rationale: Strong general evidence for the mechanism, but not verified for sustainability behaviour or campus
+    settings.
+  context_match:
+    behaviour: indirect
+    higher_education: not verified
+    india: none found
+  risks:
+  - Does not help where the facility is missing, hence deprioritised under access constraints
+  effect_summary: Medium in general goal pursuit; unknown here
+  added_in: '1.0'
+  addition_justification: Willingness above self-reported behaviour (WB_CONTRAST) and routine and time barriers were
+    frequent in the development study (see the accompanying article). No v0.2 record targets the intention-behaviour gap
+    through planning.
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.
+- id: INT-DF-01
+  name: Make the sustainable option the default (choice architecture)
+  category: Choice architecture
+  function: Environmental restructuring
+  com_b:
+  - Automatic motivation
+  - Physical opportunity
+  target_constructs:
+  - B
+  targets_patterns:
+  - STRONG_BARRIER
+  - WB_CONTRAST
+  - AB_CONTRAST
+  targets_barriers:
+  - effort
+  - routine
+  - time
+  domains:
+  - products
+  - reuse
+  requires: []
+  deprioritise_if: []
+  level: institutional
+  feasibility:
+    resources:
+    - Agreement of canteen, print services or shop
+    cost_estimate: low to medium
+    infrastructure: null
+    stakeholders:
+    - Canteen
+    - Estates
+    - IT services
+  evaluation_measures:
+  - Share of sustainable choices (sales or print logs)
+  - Behaviour items Q29, Q33
+  description: Change the default so the sustainable choice needs no extra effort, for example reusable containers by default
+    in the canteen or double-sided printing by default.
+  target_behaviour: Sustainable purchasing and reuse (Q29, Q33)
+  theoretical_foundation: Choice architecture; COM-B automatic motivation
+  evidence:
+  - ref_id: JACHIMOWICZ2019
+    citation: 'Jachimowicz, J. M., Duncan, S., Weber, E. U., & Johnson, E. J. (2019). When and why defaults influence decisions:
+      A meta-analysis of default effects. Behavioural Public Policy, 3(2), 159-186.'
+    doi_or_url: 10.1017/bpp.2018.43
+    evidence_type: effectiveness
+    design: review
+    population: 58 default studies, n = 73,675
+    location: Multiple
+    setting: Mixed
+    finding: Defaults had an average effect of d = 0.68 (95% CI 0.53 to 0.83), but were less effective in environmental domains
+      than consumer domains.
+    limitations: Heterogeneous; few campus studies.
+    strength: strong
+    behaviour_match: related
+    verified_from: https://ideas.repec.org/a/cup/bpubpo/v3y2019i02p159-186_00.html
+    verified_level: record_or_abstract
+  - ref_id: BYERLY2018
+    citation: 'Byerly, H., Balmford, A., Ferraro, P. J., Wagner, C. H., Palchak, E., Polasky, S., Ricketts, T. H., Schwartz,
+      A. J., & Fisher, B. (2018). Nudging pro-environmental behavior: Evidence and opportunities. Frontiers in Ecology and
+      the Environment, 16(3), 159-168.'
+    doi_or_url: 10.1002/fee.1777
+    evidence_type: effectiveness
+    design: review
+    population: 72 studies, 160 interventions
+    location: Multiple
+    setting: Mixed
+    finding: Norms and defaults gave the most consistent effects, for example double-sided printing defaults and smaller plates.
+    limitations: Narrative synthesis.
+    strength: moderate
+    behaviour_match: related
+    verified_from: https://www.repository.cam.ac.uk/bitstream/handle/1810/276879/Byerly_et_al-2018-Frontiers_in_Ecology_and_the_Environment.pdf?sequence=3
+    verified_level: full_text_available
+  evidence_class: moderate
+  evidence_class_rationale: Meta-analytic evidence for defaults, with weaker effects in environmental domains; no Indian or
+    campus-waste study verified.
+  context_match:
+    behaviour: related
+    higher_education: some examples (printing)
+    india: none found
+  risks:
+  - Perceived paternalism; keep an easy opt-out
+  effect_summary: Moderate in general, smaller in environmental domains
+  added_in: '1.0'
+  addition_justification: Effort and routine were frequent strong barriers in the development study (see the accompanying
+    article). No v0.2 record changes defaults; defaults are the mechanism most directly aimed at effort.
+  evidence_status: identified
+  applicability:
+    setting: null
+    assessed_by: null
+    date: null
+    notes: Applicability to any specific institution not yet assessed; needs full-text review and institutional input.

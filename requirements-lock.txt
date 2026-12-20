@@ -1,0 +1,11 @@
+# Exact versions used to produce tests/expected_synthetic.json (Python 3.13.18)
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+statsmodels==0.15.0
+scikit-learn==1.10.0
+matplotlib==3.11.2
+pyyaml==6.0.3
+openpyxl==3.1.5
+pytest==9.1.1
+# R 4.5.3, lavaan 0.7.2, semTools 0.5.9

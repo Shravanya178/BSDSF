@@ -1,0 +1,44 @@
+# BSDSF instrument map (default instrument, form numbering Q1-Q44).
+# Copy and edit this file to use BSDSF with another questionnaire: change item codes,
+# scale range, context labels or exposure sources, then pass --config to the CLI.
+# Construct structure follows Salahange et al. (2024), DOI 10.1007/s43621-024-00623-6.
+# Form Q9-Q40 correspond to original instrument items 2-33 (item 1 = open-ended Q8).
+# All closed items are scored 0-5. No item is reverse coded in this form
+# (all are positively worded).
+scale: {min: 0, max: 5}
+constructs:
+  K:  {label: Sustainability knowledge, items: [Q9, Q10]}
+  A:  {label: Sustainability attitude, items: [Q11, Q12, Q13, Q14, Q15, Q16, Q17, Q18, Q19, Q20, Q21, Q22, Q23]}
+  W:  {label: Willingness to act, items: [Q24, Q25, Q26, Q27]}
+  B:  {label: Self-reported sustainable behaviour, items: [Q28, Q29, Q30, Q31, Q32, Q33]}
+  SE: {label: Self-efficacy, items: [Q34, Q35, Q36, Q37, Q38, Q39, Q40]}
+reverse_coded: []
+adapted_items: [Q39, Q40]   # adapted from teacher-education originals (items 32, 33)
+open_ended_knowledge: Q8
+# Missing-data rule (pre-specified): a construct score is computed only when
+# at least 75% of its items are answered; otherwise it is left missing.
+min_item_fraction: 0.75
+
+context:
+  access:
+    question: Q41
+    domains: {waste: "Waste recycling", water: "Drinking water", transport: "Cleaner Transport", reuse: "Reuse facilities", products: "Sustainable products"}
+    # ordinal, higher = more favourable
+    coding: {"Not available": 0, "Difficult to get": 1, "Accessible": 2, "Easily accessible": 3}
+  control:
+    question: Q42
+    domains: {waste: "Waste disposal", transport: "Daily transportation", electricity: "Electricity", water: "Water consumption", food: "Food choices", purchasing: "Purchasing"}
+    coding: {"No control": 0, "Very little control": 1, "Some control": 2, "Complete control": 3}
+  barriers:
+    question: Q43
+    domains: {time: "Limited time", effort: "Extra Effort", routine: "Inconvenience", cost: "High cost", facilities: "Low facilities", control: "Limited personal control", information: "Low information", support: "Less support"}
+    # ordinal, higher = stronger constraint (direction opposite to access/control)
+    coding: {"Not at all": 0, "Slightly": 1, "Moderately": 2, "Considerably": 3, "Extremely": 4, "Not applicable": null}
+  exposure:
+    question: Q44
+    sources: ["Formal academic courses or subjects", "Workshops or seminars", "College sustainability campaigns or initiatives", "Student clubs or volunteering activities", "Online content or social media", "Workplace or internship training", "Personal reading or self-learning", "Other"]
+
+# Optional respondent background columns. When preparing a form export, these form
+# questions are renamed; every other non-instrument column (e-mail, timestamp, names)
+# is dropped. All background fields are optional for analysis.
+background: {Q3: institution, Q5: discipline, Q6: year, Q7: living}

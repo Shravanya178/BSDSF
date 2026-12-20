@@ -1,0 +1,24 @@
+{
+ "source": "examples/synthetic_demo_responses.csv (SYNTHETIC, 300 rows)",
+ "note": "Locks the computation on synthetic data. Not findings. Change only with a deliberate, documented change to the framework.",
+ "construct_means": {
+  "K": 3.0983050847457627,
+  "A": 3.3325256410256405,
+  "W": 3.202222222222222,
+  "B": 2.7382222222222223,
+  "SE": 2.972698412698413
+ },
+ "alpha": {
+  "K": 0.6916195787413386,
+  "A": 0.942033015477264,
+  "W": 0.8342621891900974,
+  "B": 0.8700577643854277,
+  "SE": 0.8980093894133814
+ },
+ "pct_empty_by_mode": {
+  "A_score_only": 46.66666666666666,
+  "B_context_filtered": 46.66666666666666,
+  "C_context_enriched": 0.6666666666666667
+ },
+ "modeC_shortlists_sha256": "e46c8dd4308738e3a7480bdc4a391aad67f3482f771c411b743136fcba3ae90a"
+}

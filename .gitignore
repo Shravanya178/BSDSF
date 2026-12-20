@@ -1,0 +1,22 @@
+# Never commit survey data or results computed from it.
+data/
+results/
+outputs/
+*.xlsx
+*.xls
+!examples/*.csv
+# Keep only the synthetic demo and templates as CSV in the repository
+*.csv
+!examples/synthetic_demo_responses.csv
+!docs/data_template.csv
+!ikb/IKB_v1.0_summary.csv
+*.jsonl
+calibration*.json
+.env
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+.Rhistory

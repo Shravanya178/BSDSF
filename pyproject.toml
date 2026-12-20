@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bsdsf"
+version = "1.0.0"
+description = "Behavioural Sustainability Decision Support Framework: explainable, rule-based decision support from sustainability survey responses"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.0", "pandas>=2.2", "scipy>=1.13", "statsmodels>=0.14", "scikit-learn>=1.5",
+                "matplotlib>=3.9", "pyyaml>=6.0", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[project.scripts]
+bsdsf = "bsdsf.cli:main"
+
+[tool.setuptools]
+packages = ["bsdsf"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
